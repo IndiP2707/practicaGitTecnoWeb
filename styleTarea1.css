@@ -1,0 +1,36 @@
+#primerdiv{
+    text-align: left;
+}
+
+#segundodiv{
+    text-align: right;
+}
+
+#tercerdiv{
+    text-align: right;
+}
+
+.alineacion1{
+    text-align: justify;
+}
+
+
+h1{
+    color:#B0967D;
+    
+}
+
+h2{
+    color:#B0967D;
+    text-decoration: underline;
+    text-decoration-color:#B0967D;
+}
+
+h4{
+    color:#B0967D;
+
+}
+
+.contenido_terciario{
+    color:#dbaf86;
+}
